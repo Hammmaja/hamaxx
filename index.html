@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Top Up Game - Beranda</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="navbar-left">
+      <a href="#" class="logo" aria-label="Logo Gogatsu Store">
+        <img src="Logo.png"/>
+      </a>
+      <input type="search" id="search" placeholder="Cari Game atau Voucher" aria-label="Cari Game atau Voucher" />
+    </div>
+    <nav class="navbar-menu" aria-label="Menu Navigasi Utama">
+      <button class="nav-btn active" data-filter="topup" aria-pressed="true">Topup</button>
+      <button class="nav-btn" data-filter="cek-transaksi" aria-pressed="false">Cek Transaksi</button>
+      <button class="nav-btn" data-filter="leaderboard" aria-pressed="false">Leaderboard</button>
+      <button class="nav-btn" data-filter="Promo Bulanan" aria-pressed="false">Promo Bulanan</button>
+    </nav>
+    <div class="navbar-right">
+      <button class="btn-ghost" aria-label="Masuk">Masuk</button>
+      <button class="btn-ghost" aria-label="Daftar">Daftar</button>
+      <select aria-label="Pilih mata uang dan bahasa" class="currency-select">
+        <option value="id-idr" selected>ID / IDR</option>
+        <option value="us-usd">US / USD</option>
+      </select>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="banner-section" aria-label="Promosi Weekly Diamond Pass">
+      <img src="Banner.png" alt="Banner Weekly Diamond Pass game" />
+    </section>
+
+    <section class="section-recommendation" aria-labelledby="rec-title">
+      <h2 id="rec-title" class="section-title">✨ REKOMENDASI</h2>
+      <p class="section-subtitle">Berikut adalah beberapa produk yang kami rekomendasikan untuk kamu.</p>
+      <div class="scroll-container horizontal-scroll" tabindex="0">
+        <article class="game-card" tabindex="0" data-game="Mobile Legends" data-category="topup">
+          <img src="ML.png" alt="Logo Mobile Legends dengan karakter game warna gelap" />
+          <div class="card-text">
+            <h3 class="game-title">Mobile Legends</h3>
+            <p class="game-subtitle">Moonton</p>
+          </div>
+        </article>
+        <article class="game-card" tabindex="0" data-game="Magic Chess Go Go" data-category="topup">
+          <img src="MCGG.png" alt="Logo Magic Chess Go Go dengan karakter game warna cerah" />
+          <div class="card-text">
+            <h3 class="game-title">Magic Chess : Go Go</h3>
+            <p class="game-subtitle">Vizta Games</p>
+          </div>
+        </article>
+        <article class="game-card" tabindex="0" data-game="Free Fire" data-category="topup">
+          <img src="FF.png" alt="Logo Free Fire dengan karakter prajurit game warna gelap" />
+          <div class="card-text">
+            <h3 class="game-title">Free Fire</h3>
+            <p class="game-subtitle">Garena</p>
+          </div>
+        </article>
+        <article class="game-card" tabindex="0" data-game="Delta Force" data-category="topup">
+          <img src="DELTA.png" alt="Logo Delta Force dengan karakter prajurit game warna gelap" />
+          <div class="card-text">
+            <h3 class="game-title">Delta Force - Garena</h3>
+            <p class="game-subtitle">Garena</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-popular" aria-labelledby="pop-title">
+      <h2 id="pop-title" class="section-title">🔥 POPULER SEKARANG!</h2>
+      <p class="section-subtitle">Berikut adalah beberapa produk yang paling populer saat ini.</p>
+      <div class="scroll-container horizontal-scroll" tabindex="0">
+        <article class="game-card" tabindex="0" data-game="Top Up Koin TikTok" data-category="topup">
+          <img src="TTKOIN.png" alt="Logo TikTok koin top up hadiah virtual" />
+          <div class="card-text">
+            <h3 class="game-title">Top Up Koin TikTok</h3>
+            <p class="game-subtitle">Tiktok</p>
+          </div>
+        </article>
+        <article class="game-card" tabindex="0" data-game="Jasa Joki Magic Chess" data-category="topup">
+          <img src="MCGGJOKI.png" alt="Logo dan karakter Magic Chess Go Go" />
+          <div class="card-text">
+            <h3 class="game-title">Jasa Joki Magic Chess</h3>
+            <p class="game-subtitle">Vizta Games</p>
+          </div>
+        </article>
+        <article class="game-card" tabindex="0" data-game="Mobile Legends" data-category="topup">
+          <img src="ML.png" alt="Logo Mobile Legends dengan karakter game" />
+          <div class="card-text">
+            <h3 class="game-title">Mobile Legends</h3>
+            <p class="game-subtitle">Moonton</p>
+          </div>
+        </article>
+
+        <article class="game-card" tabindex="0" data-game="Magic Chess Go Go" data-category="topup">
+          <img src="MCGG.png" />
+          <div class="card-text">
+            <h3 class="game-title">Magic Chess : Go Go</h3>
+            <p class="game-subtitle">Vizta Games</p>
+          </div>
+        </article>
+        <article class="game-card" tabindex="0" data-game="Joki Rank Mobile Legends" data-category="topup">
+          <img src="JOKIML.png" />
+          <div class="card-text">
+            <h3 class="game-title">Joki Rank Mobile Legends</h3>
+            <p class="game-subtitle">mobilelegends</p>
+          </div>
+        </article>
+        <article class="game-card" tabindex="0" data-game="Free Fire" data-category="topup">
+          <img src="FF.png"/>
+          <div class="card-text">
+            <h3 class="game-title">Free Fire</h3>
+            <p class="game-subtitle">Garena</p>
+          </div>
+        </article>
+
+        <article class="game-card" tabindex="0" data-game="ROBLOX Voucher" data-category="topup">
+          <img src="ROBLOX.png" />
+          <div class="card-text">
+            <h3 class="game-title">ROBLOX - Voucher</h3>
+            <p class="game-subtitle">roblox</p>
+          </div>
+        </article>
+        <article class="game-card" tabindex="0" data-game="PUBG Mobile" data-category="topup">
+          <img src="PUBG.png" />
+          <div class="card-text">
+            <h3 class="game-title">PUBG Mobile</h3>
+            <p class="game-subtitle">Tencent Games</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-category-buttons" aria-label="Kategori filter produk">
+      <button class="category-btn active" data-category="topup" aria-pressed="true">Top Up</button>
+      <button class="category-btn" data-category="gamebaru" aria-pressed="false">Game Baru</button>
+      <button class="category-btn" data-category="jasajoki" aria-pressed="false">Jasa Joki</button>
+      <button class="category-btn" data-category="voucher" aria-pressed="false">Voucher</button>
+      <button class="category-btn" data-category="livestream" aria-pressed="false">Livestreaming</button>
+      <button class="category-btn" data-category="pulsa" aria-pressed="false">Pulsa, Data & Tagihan</button>
+    </section>
+
+    <section class="section-product-grid" aria-label="Grid produk game top up">
+      <!-- Berikut produk 12 kartu game -->
+      <article class="product-card" tabindex="0" data-category="topup" data-game="TikTok">
+        <img src="TTB.png" alt="Thumbnail game TikTok live gift card warna cerah" />
+        <h3 class="product-name">TikTok</h3>
+        <div class="product-flag">ID</div>
+      </article>
+
+      <article class="product-card" tabindex="0" data-category="topup" data-game="Mobile Legends">
+        <img src="MLB.png" alt="Thumbnail game Mobile Legends dengan karakter pria dan warna gelap" />
+        <h3 class="product-name">Mobile Legends</h3>
+        <div class="product-flag">ID</div>
+      </article>
+
+      <article class="product-card" tabindex="0" data-category="topup" data-game="Magic Chess">
+        <img src="MCGGB.png" alt="Thumbnail Magic Chess Go Go game dengan beberapa karakter wanita" />
+        <h3 class="product-name">Magic Chess</h3>
+        <div class="product-flag">ID</div>
+      </article>
+
+      <article class="product-card" tabindex="0" data-category="topup" data-game="Free Fire">
+        <img src="FFB.png" alt="Thumbnail Free Fire karakter pria dengan kacamata hitam" />
+        <h3 class="product-name">Free Fire</h3>
+        <div class="product-flag">ID</div>
+      </article>
+
+      <article class="product-card" tabindex="0" data-category="topup" data-game="Roblox">
+        <img src="ROBLOX B.png" alt="Thumbnail Roblox dengan logo berwarna hijau" />
+        <h3 class="product-name">Roblox</h3>
+        <div class="product-flag">ID</div>
+      </article>
+
+      <article class="product-card" tabindex="0" data-category="topup" data-game="Free Fire Max">
+        <img src="FFBM.png" alt="Thumbnail Free Fire Max karakter prajurit dengan efek merah" />
+        <h3 class="product-name">Free Fire Max</h3>
+        <div class="product-flag">ID</div>
+      </article>
+
+      <article class="product-card" tabindex="0" data-category="topup" data-game="Saint Seiya">
+        <img src="SIB.png" alt="Thumbnail Saint Seiya karakter pria memakai armor emas" />
+        <h3 class="product-name">Saint Seiya</h3>
+        <div class="product-flag">ID</div>
+      </article>
+
+      <article class="product-card" tabindex="0" data-category="topup" data-game="Haikyuu">
+        <img src="HB.png" alt="Thumbnail Haikyuu karakter anime olahraga volly" />
+        <h3 class="product-name">Haikyuu</h3>
+        <div class="product-flag">ID</div>
+      </article>
+
+      <article class="product-card" tabindex="0" data-category="topup" data-game="Honkai Star Rail">
+        <img src="HSRB.png" alt="Thumbnail Honkai Star Rail karakter anime warna hitam putih" />
+        <h3 class="product-name">Honkai Star Rail</h3>
+        <div class="product-flag">ID</div>
+      </article>
+
+      <article class="product-card" tabindex="0" data-category="topup" data-game="Mobile Legends Global">
+        <img src="MLB.png" alt="Thumbnail Mobile Legends karakter wanita warna cerah" />
+        <h3 class="product-name">Mobile Legends Global</h3>
+        <div class="product-flag">GLOBAL</div>
+      </article>
+
+      <article class="product-card" tabindex="0" data-category="topup" data-game="PUBG Mobile Indonesia">
+        <img src="PUBGB.png" alt="Thumbnail PUBG Mobile prajurit dengan helm tempur" />
+        <h3 class="product-name">PUBG Mobile</h3>
+        <div class="product-flag">ID</div>
+      </article>
+
+      <article class="product-card" tabindex="0" data-category="topup" data-game="Genshin Impact">
+        <img src="GIB.png" alt="Thumbnail Genshin Impact karakter anime perempuan warna cerah" />
+        <h3 class="product-name">Genshin Impact</h3>
+        <div class="product-flag">ID</div>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
